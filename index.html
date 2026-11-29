@@ -52,9 +52,14 @@
             </li>
           </ul>
         </address>
+        <button class="burger-btn" type="button" aria-label="Open menu">
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger"></use>
+          </svg>
+        </button>
       </div>
     </header>
-
+    <div class="mobile-menu"></div>
     <main>
       <section class="hero" id="hero">
         <div class="container">
@@ -128,6 +133,7 @@
           <ul class="team-cards">
             <li class="card-1">
               <img
+                srcset="./images/team-1.jpg 1x, ./images/team-1@2x.jpg 2x"
                 src="./images/team-1.jpg"
                 alt="Mark Guerrero"
                 width="264"
@@ -170,6 +176,7 @@
             </li>
             <li class="card-2">
               <img
+                srcset="./images/team-2.jpg 1x, ./images/team-2@2x.jpg 2x"
                 src="./images/team-2.jpg"
                 alt="Tom Ford"
                 width="264"
@@ -212,6 +219,7 @@
             </li>
             <li class="card-3">
               <img
+                srcset="./images/team-3.jpg 1x, ./images/team-3@2x.jpg 2x"
                 src="./images/team-3.jpg"
                 alt="Camila Garcia"
                 width="264"
@@ -254,6 +262,7 @@
             </li>
             <li class="card-4">
               <img
+                srcset="./images/team-4.jpg 1x, ./images/team-4@2x.jpg 2x"
                 src="./images/team-4.jpg"
                 alt="Daniel Wilson"
                 width="264"
@@ -305,6 +314,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-1.jpg    1x,
+                    ./images/portfolio-1@2x.jpg 2x
+                  "
                   src="./images/portfolio-1.jpg"
                   alt="Banking App"
                   width="360"
@@ -325,6 +338,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-2.jpg    1x,
+                    ./images/portfolio-2@2x.jpg 2x
+                  "
                   src="./images/portfolio-2.jpg"
                   alt="Phone in front of validator"
                   width="360"
@@ -345,6 +362,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-3.jpg    1x,
+                    ./images/portfolio-3@2x.jpg 2x
+                  "
                   src="./images/portfolio-3.jpg"
                   alt="Laptop next to the phone"
                   width="360"
@@ -365,6 +386,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-4.jpg    1x,
+                    ./images/portfolio-4@2x.jpg 2x
+                  "
                   src="./images/portfolio-4.jpg"
                   alt="Nutrasy of car"
                   width="360"
@@ -385,6 +410,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-5.jpg    1x,
+                    ./images/portfolio-5@2x.jpg 2x
+                  "
                   src="./images/portfolio-5.jpg"
                   alt="Phone and wallpapers"
                   width="360"
@@ -404,6 +433,10 @@
             <li class="crd">
               <div class="portfolio-wrapper">
                 <img
+                  srcset="
+                    ./images/portfolio-6.jpg    1x,
+                    ./images/portfolio-6@2x.jpg 2x
+                  "
                   src="./images/portfolio-6.jpg"
                   alt="Girl in the orange t-shirt"
                   width="360"
@@ -561,8 +594,10 @@
                   <use href="./images/icons.svg#check-mark"></use>
                 </svg>
               </span>
-              I accept the terms and conditions of the
-              <a class="modal-privacy-link" href="">Privacy Policy</a>
+              <span>
+                I accept the terms and conditions of the
+                <a class="modal-privacy-link" href="">Privacy Policy</a>
+              </span>
             </label>
           </div>
           <button class="modal-button-submit" type="submit">Send</button>
